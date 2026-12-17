@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="#F1F5F9">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:layout_marginBottom="12dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Select up to 6 sensors" android:textSize="20sp" android:textColor="#1E293B" />
+        <Button android:id="@+id/connectButton" android:layout_width="180dp" android:layout_height="52dp"
+            android:text="Connect" android:textAllCaps="false" android:enabled="false"
+            android:textSize="16sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:orientation="horizontal" android:baselineAligned="false">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="vertical" android:background="#FFFFFF" android:padding="12dp" android:layout_marginEnd="8dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Available · tap to add" android:textSize="15sp" android:textColor="#475569" android:paddingBottom="8dp" />
+            <ListView android:id="@+id/scanningList" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:divider="#E2E8F0" android:dividerHeight="1dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="vertical" android:background="#FFFFFF" android:padding="12dp" android:layout_marginStart="8dp">
+            <TextView android:id="@+id/selectionCount" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Selected 0/6 · tap to remove" android:textSize="15sp" android:textColor="#475569" android:paddingBottom="8dp" />
+            <ListView android:id="@+id/selectedList" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:divider="#E2E8F0" android:dividerHeight="1dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

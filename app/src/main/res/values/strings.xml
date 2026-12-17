@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BioIES v3 Dev</string>
+    <string name="main_activity_title">BioIES v3 Dev</string>
+    <string name="settings_activity_title">Support Preferences</string>
+    <string name="ble_not_supported">BLE is not supported</string>
+    <string name="error_bluetooth_not_supported">Bluetooth not supported.</string>
+    <string name="menu_reset">Reset</string>
+    <string name="menu_connect">Connect</string>
+    <string name="menu_disconnect">Disconnect</string>
+    <string name="menu_scan">Scan</string>
+    <string name="menu_stop">Stop</string>
+    <string name="action_export">Export</string>
+    <string name="start_streaming">Start Streaming</string>
+    <string name="stop_streaming">Stop Streaming</string>
+
+    <string name="enable_debug_info">Enable Debug Information</string>
+    <string name="disable_debug_info">Disable Debug Information</string>
+</resources>
